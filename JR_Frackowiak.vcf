@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:J.R. Frackowiak
+N:Frackowiak;J.R.;;;
+ORG:Home Improvement Pro
+TITLE:Home Improvement Consultant
+TEL;TYPE=CELL,VOICE:+1-503-732-6682
+EMAIL;TYPE=WORK:jr@homeimprovementpro.biz
+URL:https://homeimprovementpro.biz
+ADR;TYPE=WORK:;;2050 Beavercreek Rd., Suite #101-160;Oregon City;OR;97045;USA
+NOTE:Helping Homeowners for Over 30 Years!
+END:VCARD
